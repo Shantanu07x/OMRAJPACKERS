@@ -38,10 +38,10 @@ class Packers_movers extends MX_Controller
     function get_title($city, $state)
     { 
         $seo = array(
-            // "Siliguri" => array(
-            //     "title" => "",
-            //     "desc" => ""
-            // ),
+            "Begusarai" => array(
+                "title" => "Begusarai Packers and Movers Bihar | Charges from ₹3,000",
+                "desc" => "Hire ISO-certified packers and movers in Begusarai & Barauni for safe home, office & bike shifting. Transparent rates from ₹3,000, GPS tracking & insurance."
+            ),
         );
         foreach ($seo as $k => $s) {
             if ($k == $city) {
