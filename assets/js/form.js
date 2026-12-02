@@ -1,3 +1,4 @@
+
 document.addEventListener("DOMContentLoaded", function () {
     // Inject custom validation styles
     if (!document.getElementById("validation-custom-styles")) {
@@ -49,7 +50,7 @@ document.addEventListener("DOMContentLoaded", function () {
             const url = this.getAttribute("data-url");
             const resultBoxId = this.getAttribute("data-result");
             const resultBox = document.getElementById(resultBoxId);
-            
+
             // Get fields
             const nameInput = form.querySelector('input[name="name"]');
             const phoneInput = form.querySelector('input[name="phone"]');
@@ -60,21 +61,18 @@ document.addEventListener("DOMContentLoaded", function () {
             function showError(inputEl, message) {
                 if (!inputEl) return;
                 inputEl.classList.add("input-error-highlight");
-                
+
                 const errorDiv = document.createElement("div");
                 errorDiv.className = "field-error-msg";
                 errorDiv.innerHTML = `<i class="bi bi-exclamation-circle-fill"></i> ${message}`;
-                
-                // Find the wrapper (either .field-wrap, .form-group, or parent)
+
                 const wrapper = inputEl.closest(".field-wrap") || inputEl.closest(".form-group") || inputEl.parentElement;
-                
-                // Force wrap if wrapper is a flex container
+
                 const computedStyle = window.getComputedStyle(wrapper);
                 if (computedStyle.display === "flex") {
                     wrapper.style.flexWrap = "wrap";
                 }
-                
-                // Append inside the wrapper
+
                 wrapper.appendChild(errorDiv);
             }
 
@@ -104,9 +102,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
             if (hasErrors) {
                 if (resultBox) {
-                    resultBox.innerHTML = ""; // Clear loader/previous messages
+                    resultBox.innerHTML = "";
                 }
-                return; // Stop form submission
+                return;
             }
 
             const formData = new FormData(this);
@@ -124,6 +122,16 @@ document.addEventListener("DOMContentLoaded", function () {
             .then(data => {
 
                 if (data.trim() === "1") {
+
+                    // Google Ads Conversion Tracking
+                        if (typeof gtag === "function") {
+                            gtag('event', 'conversion', {
+                                'send_to': 'AW-18508492625/39_iCPD0usMdENHexPlE',
+                                'value': 1.0,
+                                'currency': 'INR'
+                            });
+                        }
+
                     data = `
                         <div class='alert alert-success' style='margin-top: 15px;'>
                         <p style='color:green; font-weight:bold; margin-bottom: 0;'>Thank you! Your request has been submitted successfully.</p>
