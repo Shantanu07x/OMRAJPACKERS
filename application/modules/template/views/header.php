@@ -57,6 +57,32 @@
       "logo": "<?= base_url() ?>assets/img/logo/favicon.png"
     }
   </script>
+
+  <script async src="https://www.googletagmanager.com/gtm.js?id=AW-18508492625"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
+<!-- Event snippet for Submit lead form (4) conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18508492625/39_iCPD0usMdENHexPlE',
+      'value': 1.0,
+      'currency': 'INR',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
   <script type="application/ld+json">
     {
       "@context": "http://schema.org",
