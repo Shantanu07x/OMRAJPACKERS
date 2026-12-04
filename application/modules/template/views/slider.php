@@ -39,7 +39,7 @@
 
 
                 <h1 class="hero-title mb-2">
-                    <?= !empty($city) ? "Best Packers and Movers<br>in <span class=\"text-highlight\">$city</span>" : "Moving Made<br><span class=\"text-highlight\">Simple</span> for You" ?>
+                    <?= !empty($city) ? "Best Packers and Movers<br> in <span class=\"text-highlight\">$city</span>" : "Moving Made<br><span class=\"text-highlight\">Simple</span> for You" ?>
                 </h1>
 
                 <!-- Slogan with script font & shield badge -->
