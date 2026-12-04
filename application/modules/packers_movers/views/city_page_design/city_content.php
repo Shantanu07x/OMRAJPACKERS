@@ -14,6 +14,97 @@ if (strtolower($city) == "") {
    
    ";
 
+   } elseif (strtolower($state) == "bihar") {
+     $htmlcontent = "<h2>Omraj Packers and Movers in $city, Bihar</h2>
+
+            <p><a href='https://omrajpackers.com/bihar' class='text-decoration-none text-danger'>Bihar</a> is <a class='text-decoration-none text-danger' href='https://betastate.bihar.gov.in/planning/stateprofile' target='_blank'>bounded</a> by Nepal in the north and Jharkhand in the south, and the Ganga divides its plain into two unequal halves. The state <strong>covers 94,163 sq km</strong> and has <em>38 districts</em>. We at <a href='https://omrajpackers.com/bihar' class='text-decoration-none text-danger'>Omraj Packers and Movers</a> work from Patna and help families and businesses in $city with house shifting, office shifting, car and bike transport, packing and unpacking, and storage. Also you can search for the <a href='https://omrajpackers.com/$city-packers-movers-$state' class='text-decoration-none text-danger'>Packers and movers in $city</a>, and get a qoute instantaneously.
+            </p>
+<hr>
+             <h3>Local, Intercity and Interstate Moves from $city</h3>
+              <p><span class='fw-bold'>Local moves</span>: Shifting from one house or office to another within $city.</p>
+              <p><span class='fw-bold'>Intercity moves</span>: Moves between towns, on the same bank of the Ganga or across it.</p>
+              <p><span class='fw-bold'>Interstate moves</span>: Household, office, car and bike moves from Bihar to other states.</p>
+
+   ";
+
+    $htmlcontent1 = "<h2>Why Choose Omraj Packers and Movers in $city</h2>
+
+                     <ol><li>40+ years of experience</li>
+                     <li>ISO 9001:2015 certified</li>
+                     <li>Government-approved relocation service provider</li>
+                     <li>1,500+ verified moves</li>
+                     <li>4.9/5 customer rating</li>
+                     <li>Pan-India network covering 150+ cities</li>
+                     <li>IBA and ISO-approved services</li>
+                     <li>GPS-enabled live fleet tracking</li>
+                     <li>Sealed container vehicles for goods transportation</li>
+                     <li>Multi-layer secure packing</li>
+                     <li>Trained and experienced moving professionals</li>
+                     <li>Dedicated move coordinator</li>
+                     <li>Insurance options for eligible consignments</li>
+                     <li>Transparent and competitive pricing</li>
+                     <li>Timely delivery</li>
+                     <li>24×7 customer support</li></ol>
+                     <hr>
+
+                     <h3>Moving Within Bihar from $city</h3>
+                     <p>We move furniture, appliances, office files and vehicles between Bihar's towns, including <b>Patna</b>, <b>Gaya</b>, <b>Muzaffarpur</b>, <b>Bhagalpur</b>, <b>Darbhanga</b>, <b>Begusarai</b> and <b>Purnia</b>. Give us the lane, floor and nearest main road at pickup and delivery, and we pick a vehicle that fits.</p>
+
+   ";
+
+   $htmlcontent2 = "<h3>Why a Bihar Move Can Run Late: Floods, Bridges and Heat</h3>
+<br>
+          <h4>Floods and embankment breaches</h4>
+<p>On 13 September 2026, more than 48 lakh people in 15 districts were affected, and the Kosi, Burhi Gandak, Ganga, Punpun, Bagmati and Ghaghra stayed above the danger mark at several places. On 30 September, the Gandak at Bagaha reached a record 91.25 metres, and the embankment breached at four places in West Champaran. Flooded roads can change the route, so confirm your dates with us early.</p>
+<h4>The Ganga at record levels</h4>
+
+<p>In September 2026, the Ganga crossed its highest recorded level at Gandhi Ghat in Patna, Pandarak in Patna district and Sultanganj in Bhagalpur district. Many routes between north and south Bihar cross the river, so tell us if your date falls in the flood season. If you are shifting from <a href='https://omrajpackers.com/jehanabad-packers-movers-bihar' class='text-decoration-none text-danger'>Jehanabad</a>, we check the road towards <a href='https://omrajpackers.com/patna-packers-movers-bihar' class='text-decoration-none text-danger'>Patna</a> and <a href='https://omrajpackers.com/gaya-packers-movers-bihar' class='text-decoration-none text-danger'>Gaya</a> a day before the truck leaves, so you hear about any delay early.</p>
+
+<h4>Vikramshila Setu</h4>
+<p>After a section of the bridge at Bhagalpur was damaged, temporary Bailey bridges were installed, and light vehicles were allowed again from 7 June 2026. Patna Press reported that buses and trucks would be barred in the first phase. Bridge rules change, so ask us again close to your date.</p>
+<h4>Heat and monsoon</h4>
+<p>Around 21 May 2026, temperatures were forecast to cross 43°C in parts of Bihar, so we suggest early morning loading. The state's normal rainfall is 1,205 mm over about 52.5 rainy days a year, and the 2026 monsoon was expected around 15 June. In the rains, cartons and mattresses need covering, and we plan the loading time with you.</p>
+<hr>
+
+<h3>Packers and Movers Charges in $city</h3>
+<p>There is no fixed rate. The price depends on the quantity of goods, the distance, packing materials, floor access and any other services. Share your moving details, and we give you an estimate. Get the quote in writing, with both addresses written on it.</p>
+
+<hr>
+
+<h3>How Omraj Packers and Movers Plans Your Move</h3>
+<ol><li><span class='fw-bold'>Share details</span>: Call or WhatsApp us with your pickup address, delivery address, goods, floor and date.</li>
+<li><span class='fw-bold'>Get an estimate</span>: We work out the price from your details.</li>
+<li><span class='fw-bold'>Pack and load</span>: We pack your items and load them onto the vehicle.</li>
+<li><span class='fw-bold'>Deliver</span>: We unload at the new address, and you tick the boxes off your list.</li></ol>
+
+<hr>
+<h3>Insurance for Moving from $city</h3>
+<p>We offer insurance options for eligible consignments. Check the coverage, exclusions and conditions before you confirm your booking. Declare high-value items, keep invoices and photos, and write any damage on the delivery receipt.</p>
+
+<hr>
+
+<h3>What to Check Before Hiring Packers and Movers</h3>
+<ul><li>A written quote with both addresses and dates</li>
+<li>Insurance coverage, exclusions and conditions in writing</li>
+<li>The registration and certificate details of the company</li>
+<li>Receipts for every payment</li></ul>
+<hr>
+         ";
+
+   $htmlcontent3 = "<h3>Moving From Bihar to Other States</h3>
+<p>We move goods from Bihar to destinations across India, including:</p>
+<p><span class='fw-bold'>East India</span>: Jharkhand, West Bengal and Odisha</p>
+<p><span class='fw-bold'>Northeast India</span>: Assam</p>
+<p><span class='fw-bold'>North India</span>: Uttar Pradesh and Delhi NCR</p>
+<p><span class='fw-bold'>West India</span>: Maharashtra and Gujarat</p>
+<p><span class='fw-bold'>South India</span>: Karnataka, Telangana and Tamil Nadu</p>
+<p>Didn’t find your city on the list? Name the destination, and we confirm the route with you.</p>
+<hr>
+
+<h4>Get a Quote: Packers and Movers Near You in $city</h4>
+<p>Book Omraj Packers and Movers in $city. <a href='https://omrajpackers.com/contact-us/' class='text-decoration-none text-danger'>Contact us</a> by calling or WhatsApp +91 99022 00448, or email omrajpackers43@gmail.com.</a></p>
+   ";
+
    } elseif (strtolower($state) == "jharkhand") {
      $htmlcontent = "<h2>Best Packers and Movers in $city for Safe, Affordable and Reliable Relocation</h2>
 
