@@ -102,47 +102,65 @@ $city_reviews = [
 
 ?>
 <?php
-$city_key = strtolower(trim($city));
+if (!empty($state) && strcasecmp(trim($state), 'Bihar') === 0) {
 
-if ($city_key === 'delhi ') {
-
-    // Delhi FAQs
+    // Bihar FAQs
     $city_faqs = [
         [
-            'q' => "How Much Do Packers and Movers Charge in Delhi?",
-            'a' => "For local shifting inside Delhi, charges usually start from <b>₹3,500</b> for a 1 BHK. The final price depends on the floor, lift availability, distance and the amount of goods."
+            'q' => "How early should I book packers and movers in $city?",
+            'a' => "As early as you can, and earlier for the flood season and busy dates."
         ],
         [
-            'q' => "Do You Handle Shifting in Narrow Lanes and Society Gates with Timing Rules?",
-            'a' => "Yes. Tell us your society's entry timings and parking rules beforehand and we will plan the vehicle size and arrival time accordingly."
+            'q' => "Do you move goods within Bihar, from north Bihar to south Bihar?",
+            'a' => "Yes. We handle local and domestic shifting. Share both addresses and the date, and we map the route."
         ],
         [
-            'q' => "Can You Shift From Delhi to Another City?",
-            'a' => "Yes, we handle both local and intercity moves from Delhi. Share your pickup and drop address and we will send you a quote."
+            'q' => "Can you move my goods from $city to Delhi, Kolkata or Mumbai?",
+            'a' => "Yes. Give us both addresses and your date, and we choose the route with you."
         ],
+        [
+            'q' => "Can you only pack my goods while I arrange the transport?",
+            'a' => "Contact us to check whether this is available for your location."
+        ],
+        [
+            'q' => "Do you move cars and bikes from $city?",
+            'a' => "Yes. Car and bike transportation can be booked with your house shifting."
+        ],
+         [
+            'q' => "Can you store my goods?",
+            'a' => "Yes. We offer CCTV-monitored short and long-term storage. Ask us for the storage location when you book."
+        ],
+         [
+            'q' => "Is my furniture insured during the move?",
+            'a' => "Insurance options are available for eligible consignments. Check the coverage, exclusions and conditions before booking."
+        ],
+         [
+            'q' => "What if my move falls in the monsoon or flood season?",
+            'a' => "Tell us your date and both addresses, and we plan the route and loading time with you."
+        ]
     ];
 
-} elseif ($city_key === 'gaya ') {
+} elseif (!empty($state) && strcasecmp(trim($state), 'Jharkhand') === 0) {
 
-    // Gaya FAQs
+    // Jharkhand FAQs
     $city_faqs = [
         [
-            'q' => "What Is the Starting Charge for House Shifting in Gaya?",
-            'a' => "Local house shifting in Gaya starts from around <b>₹3,000</b>. Larger homes and longer routes will cost more, so it is best to ask for a quote."
+            'q' => "What Is the Starting Charge for House Shifting in Jharkhand?",
+            'a' => "Local shifting in Jharkhand starts from around <b>₹3,000</b>. Bigger homes and longer routes will cost more, so it is best to ask for a quote."
         ],
         [
-            'q' => "Do You Provide Packing Material and Labour in Gaya?",
-            'a' => "Yes, packing material and trained labour are included in our service. You can also take only transport if you want to pack things yourself."
+            'q' => "Which Cities in Jharkhand Do You Serve?",
+            'a' => "We serve Ranchi, Jamshedpur, Dhanbad, Bokaro, Hazaribagh, Deoghar and nearby areas, with pickup and delivery at your door."
         ],
         [
-            'q' => "Is Insurance Available for My Goods?",
-            'a' => "Yes, we can discuss insurance before shifting. Please read the policy terms and claim conditions before your goods are dispatched."
+            'q' => "Can You Shift My Office or Shop in Jharkhand?",
+            'a' => "Yes. We handle office and shop shifting, including files, computers and heavy fittings, and we can plan it around your working hours."
         ],
     ];
 
 } else {
 
-    // Default FAQs (all other cities)
+    // Default FAQs (all other states)
     $city_faqs = [
         [
             'q' => "How Much Do Packers and Movers Charge for Shifting of Household Goods in $city?",
@@ -241,7 +259,7 @@ if ($city_key === 'delhi ') {
                             <path d="M21 23.5L23 25.5L27 21.5" stroke="#012652" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
                         </svg>
                     </div>
-                    <h3 class="city-feature-title">Safe &amp; Secure Packing</h3>
+                    <span class="city-feature-title">Safe &amp; Secure Packing</span>
                     <p class="city-feature-desc mb-0">High-quality materials for maximum safety.</p>
                 </div>
 
@@ -252,7 +270,7 @@ if ($city_key === 'delhi ') {
                             <path d="M37 18H31V12H7C5.9 12 5 12.9 5 14V30H9C9 32.2 10.8 34 13 34C15.2 34 17 32.2 17 30H29C29 32.2 30.8 34 33 34C35.2 34 37 32.2 37 30H41C42.1 30 43 29.1 43 28V24L37 18ZM13 31.5C12.2 31.5 11.5 30.8 11.5 30C11.5 29.2 12.2 28.5 13 28.5C13.8 28.5 14.5 29.2 14.5 30C14.5 30.8 13.8 31.5 13 31.5ZM32 20H36.5L39.8 24H32V20ZM33 31.5C32.2 31.5 31.5 30.8 31.5 30C31.5 29.2 32.2 28.5 33 28.5C33.8 28.5 34.5 29.2 34.5 30C34.5 30.8 33.8 31.5 33 31.5Z" fill="#EE0416" />
                         </svg>
                     </div>
-                    <h3 class="city-feature-title">On-Time Delivery</h3>
+                    <span class="city-feature-title">On-Time Delivery</span>
                     <p class="city-feature-desc mb-0">We value your time and ensure timely delivery.</p>
                 </div>
 
@@ -268,7 +286,7 @@ if ($city_key === 'delhi ') {
                             <path d="M36 23C34.9 23 33.7 23 32.4 23C33.4 24 34 25.4 34 27V29H41V28C41 27.1 40.8 26.2 40.4 25.5C39.7 24 37.8 23 36 23Z" fill="#EE0416" />
                         </svg>
                     </div>
-                    <h3 class="city-feature-title">Experienced Team</h3>
+                    <span class="city-feature-title">Experienced Team</span>
                     <p class="city-feature-desc mb-0">Skilled professionals for a smooth move.</p>
                 </div>
 
@@ -280,7 +298,7 @@ if ($city_key === 'delhi ') {
                             <text x="24" y="32" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">&#8377;</text>
                         </svg>
                     </div>
-                    <h3 class="city-feature-title">Affordable Pricing</h3>
+                    <span class="city-feature-title">Affordable Pricing</span>
                     <p class="city-feature-desc mb-0">Best services at competitive rates.</p>
                 </div>
 
@@ -300,9 +318,9 @@ if ($city_key === 'delhi ') {
                     <span class="city-head-dash"></span>
                     <span class="city-head-tag text-uppercase fw-bold">OUR PROCESS IN <?= strtoupper($city) ?></span>
                 </div>
-                <h2 class="city-head-title fw-bold mb-2">
+                <h3 class="city-head-title fw-bold mb-2">
                     A Simple and Hassle-Free <span class="text-brand-red">Moving Process</span>
-                </h2>
+                </h3>
                 <p class="text-contrast mb-0 mx-auto city-process-subhead">
                     We follow a well-planned process to make your relocation in <?= $city ?> safe, smooth and efficient.
                 </p>
@@ -324,7 +342,7 @@ if ($city_key === 'delhi ') {
                                 <polyline points="10 9 9 9 8 9"></polyline>
                             </svg>
                         </div>
-                        <h3 class="city-process-card-title mb-2">Get a Free Quote</h3>
+                        <span class="city-process-card-title mb-2">Get a Free Quote</span>
                         <p class="city-process-card-desc mb-0">Share your moving details and get a quick estimate.</p>
                     </div>
                     <div class="city-process-arrow d-none d-lg-flex">
@@ -345,7 +363,7 @@ if ($city_key === 'delhi ') {
                                 <line x1="12" y1="22.08" x2="12" y2="12"></line>
                             </svg>
                         </div>
-                        <h3 class="city-process-card-title mb-2">Packing &amp; Labeling</h3>
+                        <span class="city-process-card-title mb-2">Packing &amp; Labeling</span>
                         <p class="city-process-card-desc mb-0">We use high-quality packing materials for safe and secure packing.</p>
                     </div>
                     <div class="city-process-arrow d-none d-lg-flex">
@@ -366,7 +384,7 @@ if ($city_key === 'delhi ') {
                                 </svg>
                             </div>
                         </div>
-                        <h3 class="city-process-card-title mb-2">Transportation</h3>
+                        <span class="city-process-card-title mb-2">Transportation</span>
                         <p class="city-process-card-desc mb-0">Your belongings are transported with care and GPS tracking.</p>
                     </div>
                     <div class="city-process-arrow d-none d-lg-flex">
@@ -385,7 +403,7 @@ if ($city_key === 'delhi ') {
                                 <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
                             </svg>
                         </div>
-                        <h3 class="city-process-card-title mb-2">Delivery &amp; Setup</h3>
+                        <span class="city-process-card-title mb-2">Delivery &amp; Setup</span>
                         <p class="city-process-card-desc mb-0">We deliver and help in setting up at your new location.</p>
                     </div>
                 </div>
@@ -406,9 +424,9 @@ if ($city_key === 'delhi ') {
                     <span class="city-head-dash"></span>
                     <span class="city-head-tag text-uppercase fw-bold">LOCALITIES &amp; NEARBY REGIONS</span>
                 </div>
-                <h2 class="city-head-title fw-bold mb-2">
+                <h3 class="city-head-title fw-bold mb-2">
                     Areas Near <span class="text-brand-red"><?= $city ?></span>
-                </h2>
+                </h3>
                 <p class="text-contrast mb-0 mx-auto city-areas-subhead">
                     We provide reliable house shifting, office relocation, vehicle transportation, and packing moving services across all major localities and areas near <?= $city ?>.
                 </p>
@@ -578,41 +596,42 @@ if ($city_key === 'delhi ') {
                     </div>
                 </div>
 
-                <!-- Right Column: FAQs Accordion -->
-                <div class="col-12 col-lg-6">
-                    <div class="d-flex align-items-center gap-2 mb-1">
-                        <span class="city-head-dash"></span>
-                        <span class="city-head-tag text-uppercase fw-bold">FREQUENTLY ASKED QUESTIONS</span>
-                    </div>
-                    <h3 class="city-head-title fs-2 fw-bold mb-2">Got Questions? <span class="text-brand-red">We Have Answers</span></h3>
-                    <p class="text-contrast mb-4 small">Everything you need to know about shifting services in <?= $city ?>:</p>
+               <!-- Right Column: FAQs Accordion -->
+<div class="col-12 col-lg-6">
+    <div class="d-flex align-items-center gap-2 mb-1">
+        <span class="city-head-dash"></span>
+        <span class="city-head-tag text-uppercase fw-bold">Got Questions? <span class="text-brand-red">We Have Answers</span></span>
+    </div>
+    <h2 class="city-head-title fs-2 fw-bold mb-2">FREQUENTLY ASKED QUESTIONS</h2>
+    <p class="text-contrast mb-4 small">Everything you need to know about shifting services in <?= $city ?>:</p>
 
-                    <div class="accordion custom-faq-accordion" id="cityFaqAccordion">
-                        <?php foreach ($city_faqs as $fidx => $faq): ?>
-                            <div class="accordion-item faq-item mb-3 rounded-3 shadow-sm overflow-hidden border">
-                                <h4 class="accordion-header" id="cityFaqHead_<?= $fidx ?>">
-                                    <button class="accordion-button faq-btn <?= $fidx > 0 ? 'collapsed' : '' ?> fw-bold" 
-                                            type="button" 
-                                            data-bs-toggle="collapse" 
-                                            data-bs-target="#cityFaqCollapse_<?= $fidx ?>" 
-                                            aria-expanded="<?= $fidx === 0 ? 'true' : 'false' ?>" 
-                                            aria-controls="cityFaqCollapse_<?= $fidx ?>">
-                                        <span class="faq-q-number me-3 fw-bold"><?= sprintf('%02d', $fidx + 1) ?></span>
-                                        <span class="faq-q-text flex-grow-1 text-dark"><?= $faq['q'] ?></span>
-                                    </button>
-                                </h4>
-                                <div id="cityFaqCollapse_<?= $fidx ?>" 
-                                     class="accordion-collapse collapse <?= $fidx === 0 ? 'show' : '' ?>" 
-                                     aria-labelledby="cityFaqHead_<?= $fidx ?>" 
-                                     data-bs-parent="#cityFaqAccordion">
-                                    <div class="accordion-body faq-body text-contrast small">
-                                        <?= $faq['a'] ?>
-                                    </div>
-                                </div>
-                            </div>
-                        <?php endforeach; ?>
+    <div class="accordion custom-faq-accordion" id="cityFaqAccordion" itemscope itemtype="https://schema.org/FAQPage">
+        <?php foreach ($city_faqs as $fidx => $faq): ?>
+            <div class="accordion-item faq-item mb-3 rounded-3 shadow-sm overflow-hidden border" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                <h3 class="accordion-header" id="cityFaqHead_<?= $fidx ?>">
+                    <button class="accordion-button faq-btn <?= $fidx > 0 ? 'collapsed' : '' ?> fw-bold"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#cityFaqCollapse_<?= $fidx ?>"
+                            aria-expanded="<?= $fidx === 0 ? 'true' : 'false' ?>"
+                            aria-controls="cityFaqCollapse_<?= $fidx ?>">
+                        <span class="faq-q-number me-3 fw-bold"><?= sprintf('%02d', $fidx + 1) ?></span>
+                        <span class="faq-q-text flex-grow-1 text-dark" itemprop="name"><?= $faq['q'] ?></span>
+                    </button>
+                </h3>
+                <div id="cityFaqCollapse_<?= $fidx ?>"
+                     class="accordion-collapse collapse <?= $fidx === 0 ? 'show' : '' ?>"
+                     aria-labelledby="cityFaqHead_<?= $fidx ?>"
+                     data-bs-parent="#cityFaqAccordion"
+                     itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                    <div class="accordion-body faq-body text-contrast small" itemprop="text">
+                        <?= $faq['a'] ?>
                     </div>
                 </div>
+            </div>
+        <?php endforeach; ?>
+    </div>
+</div>
 
             </div>
         </div>
@@ -622,7 +641,7 @@ if ($city_key === 'delhi ') {
             <section class="about-cta-banner my-0">
                 <div class="row align-items-center g-3">
                     <div class="col-12 col-xl-6">
-                        <h3 class="about-cta-title mb-1">Planning Your Next Move in <?= !empty($city) ? $city : 'Your City' ?>? Let Our Experts Handle It!</h3>
+                        <span class="about-cta-title mb-1">Planning Your Next Move in <?= !empty($city) ? $city : 'Your City' ?>? Let Our Experts Handle It!</span>
                         <p class="about-cta-subtitle mb-0">
                             Speak directly with a Senior Relocation Coordinator for instant planning &amp; fixed-price estimates.
                         </p>
