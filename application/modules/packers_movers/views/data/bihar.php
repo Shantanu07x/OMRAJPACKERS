@@ -46,6 +46,12 @@ $cities = array(
 	array('nm' => 'Sheohar', 'lat' => '26.5186', 'lon' => '85.2935', 'sc' => 'BR'),
 	array('nm' => 'Madhepura', 'lat' => '25.9213', 'lon' => '86.7921', 'sc' => 'BR'),
 	array('nm' => 'Sherghati', 'lat' => '24.5597', 'lon' => '84.7927', 'sc' => 'BR'),
+
+	array('nm' => 'Rosera', 'lat' => '25.7549', 'lon' => '86.0316', 'sc' => 'BR'),
+	array('nm' => 'Singhia Ghat', 'lat' => '25.7481', 'lon' => '85.9803', 'sc' => 'BR'),
+	array('nm' => 'Hasanpur', 'lat' => '25.7084', 'lon' => '86.1912', 'sc' => 'BR'),
+	array('nm' => 'Bithan', 'lat' => '25.6982', 'lon' => '86.2987', 'sc' => 'BR'),
+	array('nm' => 'Dalsinghsarai', 'lat' => '25.6708', 'lon' => '85.7875', 'sc' => 'BR'),
 	// array('nm' => 'Supaul', 'lat' => '26.1154', 'lon' => '86.5961', 'sc' => 'BR'),
 	// array('nm' => 'Sasaram', 'lat' => '24.9504', 'lon' => '84.0313', 'sc' => 'BR'),
 	// array('nm' => 'Jehanabad', 'lat' => '25.2137', 'lon' => '84.9870', 'sc' => 'BR'),
