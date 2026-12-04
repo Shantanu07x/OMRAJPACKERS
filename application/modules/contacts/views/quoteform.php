@@ -2,7 +2,7 @@
     <!-- Heading -->
     <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
         <div>
-            <h2 class="quote-card-title">Get a Free <span class="text-quote-red">Moving Quote</span></h2>
+            <span class="quote-card-title">Get a Free <span class="text-quote-red">Moving Quote</span></span>
             <p class="quote-card-subtitle">Fill in your details and get an instant estimate.</p>
         </div>
         <div class="quote-instant-badge d-none d-md-inline-flex align-items-center gap-2">
