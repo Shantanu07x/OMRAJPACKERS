@@ -10,9 +10,9 @@
                     <span class="quote-modal-badge">
                         <i class="bi bi-lightning-charge-fill"></i> Instant Estimate
                     </span>
-                    <h3 class="quote-modal-title" id="qteModalLabel">
+                    <span class="quote-modal-title" id="qteModalLabel">
                         Request a <span class="text-brand-red">Free Quote</span>
-                    </h3>
+                    </span>
                     <p class="quote-modal-subtitle">
                         Fill in your relocation details for instant pricing &amp; free survey.
                     </p>
