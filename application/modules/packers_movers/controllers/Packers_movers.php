@@ -39,8 +39,12 @@ class Packers_movers extends MX_Controller
     { 
         $seo = array(
             "Begusarai" => array(
-                "title" => "Begusarai Packers and Movers Bihar | Charges from ₹3,000",
+                "title" => "Begusarai Packers and Movers Bihar | All India Shiftings",
                 "desc" => "Hire ISO-certified packers and movers in Begusarai & Barauni for safe home, office & bike shifting. Transparent rates from ₹3,000, GPS tracking & insurance."
+            ),
+            "Rosera" => array(
+                "title" => "Packers and Movers in Rosera | Top packers | 9902200448",
+                "desc" => "Top packers and movers in Rosera. Safe shifting across Rosera Bazar, Gudari Bazar &amp; Mahabir Chowk. Insured home &amp; office moves. Call Om Raj Packers: 9902200448."
             ),
         );
         foreach ($seo as $k => $s) {
@@ -48,7 +52,7 @@ class Packers_movers extends MX_Controller
                 return $s;
             }
         }
-        //edit by Arshad 15-11-2024
+        //edited by Shantanu kumar
         return array(
             'title' => "Best Packers and Movers in $city, $state | " . $this->comp['company3'],
             "desc" => "Hire top-rated packers and movers in $city, $state. " . $this->comp['company3'] . " offers reliable household shifting and vehicle transport services at affordable rates."
