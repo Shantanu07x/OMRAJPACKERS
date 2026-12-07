@@ -47,7 +47,7 @@
                             <a href="<?= !empty($facebookhtml) ? $facebookhtml : 'https://facebook.com' ?>" target="_blank" rel="noopener" class="footer-social-link social-fb" title="Facebook" aria-label="Facebook">
                                 <i class="bi bi-facebook"></i>
                             </a>
-                            <a href="<?= !empty($instagramhtml) ? $instagramhtml : 'https://instagram.com' ?>" target="_blank" rel="noopener" class="footer-social-link social-ig" title="Instagram" aria-label="Instagram">
+                            <a href="<?= !empty($instagramhtml) ? $instagramhtml : 'https://www.instagram.com/omrajpackers_and_movers_' ?>" target="_blank" rel="noopener" class="footer-social-link social-ig" title="Instagram" aria-label="Instagram">
                                 <i class="bi bi-instagram"></i>
                             </a>
                             <a href="<?= !empty($youtubehtml) ? $youtubehtml : 'https://youtube.com' ?>" target="_blank" rel="noopener" class="footer-social-link social-yt" title="YouTube" aria-label="YouTube">

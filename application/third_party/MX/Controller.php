@@ -64,7 +64,7 @@ class MX_Controller
 
         $this->comp['facebookhtml'] = "";
         $this->comp['youtubehtml'] = "";
-        $this->comp['instagramhtml'] = "";
+        $this->comp['instagramhtml'] = "https://www.instagram.com/omrajpackers_and_movers_";
         $this->comp['twitterhtml'] = "";
         $this->comp['linkedinhtml'] = "";
         $this->comp['whatsapphtml'] = "https://wa.me/919902200448";
