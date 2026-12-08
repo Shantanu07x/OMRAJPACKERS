@@ -25,8 +25,8 @@ class Home extends MX_Controller
 
     {
 
-        // if (@$this->uri->segment(1) == "packers-movers-bihar-india") {
-        //     redirect("bihar", 'location', 301);
-        // }
+        if (@$this->uri->segment(1) == "Bodh Gaya-packers-movers-Bihar") {
+            redirect("bodh-gaya-packers-movers-bihar", 'location', 301);
+        }
     }
 }
