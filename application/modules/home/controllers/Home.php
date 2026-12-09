@@ -21,12 +21,12 @@ class Home extends MX_Controller
         echo Modules::run('template/layout1', $data);
     }
 
-    public function oldurl_to_newurl()
+    // public function oldurl_to_newurl()
 
-    {
+    // {
 
-        if (@$this->uri->segment(1) == "Bodh Gaya-packers-movers-Bihar") {
-            redirect("bodh-gaya-packers-movers-bihar", 'location', 301);
-        }
-    }
+    //     if (@$this->uri->segment(1) == "Bodh Gaya-packers-movers-Bihar") {
+    //         redirect("bodh-gaya-packers-movers-bihar", 'location', 301);
+    //     }
+    // }
 }
