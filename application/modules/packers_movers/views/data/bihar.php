@@ -1,7 +1,7 @@
 <?php
 //SELECT name as nm,latitude as lat,longitude as lon,state_code as sc FROM `cities` WHERE state_code='BR'
 $cities = array(
-	array('nm' => 'Bodh Gaya', 'lat' => '24.6961', 'lon' => '84.9869', 'sc' => 'BR'),
+	array('nm' => 'Bodh-Gaya', 'lat' => '24.6961', 'lon' => '84.9869', 'sc' => 'BR'),
 	array('nm' => 'Forbesganj', 'lat' => '26.3023', 'lon' => '87.2652', 'sc' => 'BR'),
 	array('nm' => 'Patna', 'lat' => '25.6127', 'lon' => '85.1589', 'sc' => 'BR'),
 	array('nm' => 'Jamalpur', 'lat' => '25.3126', 'lon' => '86.4886', 'sc' => 'BR'),
@@ -72,11 +72,11 @@ array('nm' => 'Tajpur', 'lat' => '25.8300', 'lon' => '85.7800', 'sc' => 'BR'),
 	array('nm' => 'Frazer Road Patna', 'lat' => '25.6102', 'lon' => '85.1370', 'sc' => 'BR'),
 	array('nm' => 'Exhibition Road Patna', 'lat' => '25.6089', 'lon' => '85.1415', 'sc' => 'BR'),
 
-	// array('nm' => 'Jaynagar', 'lat' => '26.5851', 'lon' => '86.1377', 'sc' => 'BR'),
-	// array('nm' => 'Lakhisarai', 'lat' => '25.1670', 'lon' => '86.0997', 'sc' => 'BR'),
-	// array('nm' => 'Samastipur', 'lat' => '25.8611', 'lon' => '85.7795', 'sc' => 'BR'),
-	// array('nm' => 'Kishanganj', 'lat' => '26.1025', 'lon' => '87.9503', 'sc' => 'BR'),
-	// array('nm' => 'Aurangabad', 'lat' => '24.7520', 'lon' => '84.3741', 'sc' => 'BR'),
+	array('nm' => 'Jaynagar', 'lat' => '26.5851', 'lon' => '86.1377', 'sc' => 'BR'),
+	array('nm' => 'Lakhisarai', 'lat' => '25.1670', 'lon' => '86.0997', 'sc' => 'BR'),
+	array('nm' => 'Samastipur', 'lat' => '25.8611', 'lon' => '85.7795', 'sc' => 'BR'),
+	array('nm' => 'Kishanganj', 'lat' => '26.1025', 'lon' => '87.9503', 'sc' => 'BR'),
+	array('nm' => 'Aurangabad', 'lat' => '24.7520', 'lon' => '84.3741', 'sc' => 'BR'),
 	// array('nm' => 'Sheikhpura', 'lat' => '25.1400', 'lon' => '85.8622', 'sc' => 'BR'),
 	// array('nm' => 'Agam Kuan Patna', 'lat' => '25.5938', 'lon' => '85.1903', 'sc' => 'BR'),
 	// array('nm' => 'Anisabad Patna', 'lat' => '25.5795', 'lon' => '85.0844', 'sc' => 'BR'),
