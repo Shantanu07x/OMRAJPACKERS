@@ -16,8 +16,9 @@
     $state = "$companystate";
   if (!@$img)
     $img = base_url('assets/img/logo/favicon.png');
-  $url = "https://$_SERVER[HTTP_HOST]$_SERVER[REQUEST_URI]";
-  $url = ($url == site_url('home')) ? site_url() : strtolower($url);
+  $path = urldecode(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH));
+$path = trim(strtolower(preg_replace('/[\s_]+/', '-', $path)), '/');
+$url  = ($path === '' || $path === 'home') ? site_url() : site_url($path);
   ?>
   <meta name="description" content="<?= @$description ?>" />
   <meta name="keywords" content="<?= @$keywords ?>" />

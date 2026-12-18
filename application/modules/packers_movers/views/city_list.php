@@ -36,8 +36,8 @@ $state = ucwords($state);
             <?php
             $st = str_replace(" ", "-", $state);
             foreach ($cities as $ct):
-                $link = strtolower(str_replace(" ", "-", $ct['nm']));
-                $statename = strtolower(str_replace(" ", "-", $st));
+                $link = urlencode(strtolower(str_replace(" ", "-", $ct['nm'])));
+                $statename = urlencode(strtolower(str_replace(" ", "-", $st)));
                 ?>
                 <div class="col-12 col-sm-6 col-md-4 col-lg-4 col-xl-4">
                     <a href="<?= site_url("$link-packers-movers-$statename") ?>"

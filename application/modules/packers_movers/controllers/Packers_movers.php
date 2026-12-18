@@ -59,7 +59,14 @@ class Packers_movers extends MX_Controller
         );
     }
     function city($state = 'Bihar', $city = 'Patna')
-    {
+    
+        {
+    // non-canonical URL ko lowercase hyphen wale URL pe 301 karo
+    $path  = trim(urldecode(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH)), '/');
+    $clean = strtolower(preg_replace('/[\s_]+/', '-', $path));
+    if ($path !== $clean) {
+        redirect(site_url($clean), 'location', 301);
+    }
         $this->load->helper('text');
         $state = str_replace("_", " ", $state);
         $state = ucwords(str_replace("-", " ", $state));

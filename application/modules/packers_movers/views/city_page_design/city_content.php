@@ -102,7 +102,7 @@ if (strtolower($city) == "") {
 <hr>
 
 <h4>Get a Quote: Packers and Movers Near You in $city</h4>
-<p>Book Omraj Packers and Movers in $city. <a href='https://omrajpackers.com/contact-us/' class='text-decoration-none text-danger'>Contact us</a> by calling or WhatsApp +91 99022 00448, or email omrajpackers43@gmail.com.</a></p>
+<p>Book Omraj Packers and Movers in $city. <a href='https://omrajpackers.com/contact-us' class='text-decoration-none text-danger'>Contact us</a> by calling or WhatsApp +91 99022 00448, or email omrajpackers43@gmail.com.</a></p>
    ";
 
    } elseif (strtolower($state) == "jharkhand") {
@@ -116,7 +116,7 @@ if (strtolower($city) == "") {
             </p>
    ";
 
-    $htmlcontent1 = "<h2h3>Why Choose Omraj Packers and Movers for Shifting in $city?</h2>
+    $htmlcontent1 = "<h2>Why Choose Omraj Packers and Movers for Shifting in $city?</h2>
 
           <p>The best moving company is not just the most affordable one. In addition, you should look for a reliable team who treats your goods carefully and explains the charges of the service.</p>
 
