@@ -215,6 +215,10 @@ if (!empty($state) && strcasecmp(trim($state), 'Bihar') === 0) {
         <section class="city-about-section py-5">
     <div class="container">
  
+    <div class="col-12 city-content">
+                    <?php echo $htmlcontent0; ?>
+                </div>
+
         <div class="city-box bg-white rounded-4 shadow-sm border p-4 p-md-5 mb-5">
             <div class="row g-4 g-lg-5">
  
