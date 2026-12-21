@@ -46,6 +46,10 @@ class Packers_movers extends MX_Controller
                 "title" => "Packers and Movers in Rosera | Top packers | 9902200448",
                 "desc" => "Top packers and movers in Rosera. Safe shifting across Rosera Bazar, Gudari Bazar &amp; Mahabir Chowk. Insured home &amp; office moves. Call Om Raj Packers: 9902200448."
             ),
+            "Samastipur" => array(
+                "title" => "Packers and Movers in Samastipur | Top packers | 9902200448",
+                "desc" => "Top packers and movers in Samastipur. Safe shifting across Samastipur Bazar, Gudari Bazar &amp; Mahabir Chowk. Insured home &amp; office moves. Call Om Raj Packers: 9902200448."
+            ),
         );
         foreach ($seo as $k => $s) {
             if ($k == $city) {
