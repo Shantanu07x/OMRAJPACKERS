@@ -51,9 +51,14 @@ class Packers_movers extends MX_Controller
                 "desc" => "Top packers and movers in Samastipur. Safe shifting across Samastipur Bazar, Gudari Bazar &amp; Mahabir Chowk. Insured home &amp; office moves. Call Om Raj Packers: 9902200448."
             ),
             "Muzaffarpur" => array(
-    "title" => "Packers and Movers in Muzaffarpur | Top packers | 9902200448",
-    "desc" => "Top packers and movers in Muzaffarpur. Safe shifting in Motijheel, Kalyani Chowk &amp; Juran Chhapra. Insured home &amp; office moves. Call Om Raj Packers: 9902200448."
+            "title" => "Muzaffarpur Packers and Movers Omraj | Top packers 9902200448",
+            "desc" => "Top packers and movers in Muzaffarpur. Safe shifting in Motijheel, Kalyani Chowk &amp; Juran Chhapra. Insured home &amp; office moves. Call Om Raj Packers: 9902200448."
 ),
+
+"Purnia" => array(
+                "title" => "Purnia Packers and Movers Bihar | Purnia, Banmankhi & Kasba",
+                "desc" => "Hire ISO-certified packers and movers in Purnia, Banmankhi & Kasba for safe home, office & bike shifting. Transparent rates from ₹3,000, GPS tracking & insurance."
+            ),
         );
         foreach ($seo as $k => $s) {
             if ($k == $city) {
